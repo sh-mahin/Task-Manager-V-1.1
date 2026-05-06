@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Task Manager Advanced
 
 This is the advanced backend that uses MySQL and JWT authentication.
@@ -97,3 +98,6 @@ Quick verification checklist
 - Non-admin users get `403` for `/tasks/all`; admin can access it.
 
 Note: replace `<TOKEN>`/`<ADMIN_TOKEN>` with the token string returned from the login call.
+=======
+# Task-Manager-V-1.1
+>>>>>>> 158745982e66f51a829f6eae478fedb194129466
